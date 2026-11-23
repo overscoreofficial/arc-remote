@@ -1,8 +1,8 @@
 # Privacy Policy for Arc Remote for LG TV
 
-Last updated: 3 October 2026
+Last updated: 23 November 2026
 
-Arc Remote ("the app") is a remote control app for LG TVs. This policy explains what information the app handles. In short: the app does not collect your personal data, has no accounts, no ads and no analytics, and sends nothing to the developer or any third party.
+Arc Remote ("the app") is a remote control app for LG TVs. This policy explains what information the app handles. In short: the app has no accounts and no ads. It collects anonymous usage data and error reports that cannot be linked to you, and the data about your TV stays on your device.
 
 ## 1. Information the app stores on your device
 
@@ -19,7 +19,7 @@ The pairing key is kept in your device's secure storage (Android Keystore). All 
 
 The app searches your local Wi-Fi network for compatible TVs and then communicates directly with the TV you choose, in order to send remote commands and read the TV's app and input lists. This traffic stays on your local network and goes between your phone and your TV only.
 
-The app requests the Android "Internet" permission because local network communication requires it. The app does not send data to any server operated by the developer or by anyone else.
+The app requests the Android "Internet" permission because local network communication requires it, and to send the anonymous usage data and error reports described in section 4. Communication with your TV never leaves your local network.
 
 ## 3. Information the app does not collect
 
@@ -29,25 +29,34 @@ The app does not collect or transmit:
 - Location data
 - Contacts, photos, files, microphone or camera data
 - Advertising identifiers
-- Usage analytics or crash reports
+- Your TV's name, IP address or MAC address
+- Pairing keys, or anything you type on the remote
 
-The app contains no advertising and no third-party tracking or analytics code.
+The app contains no advertising.
 
-## 4. Logs
+## 4. Anonymous usage data and error reports
 
-The app keeps an in-app log screen to help troubleshoot connection problems. Logs are stored on your device only and are not sent anywhere.
+To understand how the app is used and what breaks, the app sends the following to the services listed below:
+
+- **Usage data:** events such as connection attempts and how long they take, the TV brand, which TV apps you launch, favourites and shortcuts you add or remove, and how often you open the upgrade screen.
+- **Error reports:** the type of error and where in the code it happened. They contain no message text and no personal information.
+- **Technical details:** the app version, Android version, device type, screen size and language.
+- **Identifier:** each launch uses a new random ID. If you choose "Recognise this device between launches", the app keeps one random ID on your device so that launches can be linked together. It is not tied to you, and turning the option off deletes it. You can change this at any time under "Your data" in the app.
+- **IP address and location:** not stored.
+
+This data is handled by PostHog (usage data) and Sentry (error reports), both in the EU region.
 
 ## 5. Sharing of information
 
-Because the app does not collect your data, there is nothing to sell, share or disclose to third parties.
+We do not sell your data. The only parties that handle the anonymous usage data and error reports are PostHog and Sentry, which process it on our behalf.
 
 ## 6. Children
 
-The app does not knowingly collect information from anyone, including children under 13.
+The app does not knowingly collect personal information from anyone, including children under 13.
 
 ## 7. Your control
 
-You can remove a paired TV from within the app, or remove all stored data at any time by clearing the app's storage in Android settings or uninstalling the app.
+You can choose whether the app keeps a random ID on your device under "Your data" in the app. You can remove a paired TV from within the app, or remove all stored data at any time by clearing the app's storage in Android settings or uninstalling the app.
 
 ## 8. Changes to this policy
 
