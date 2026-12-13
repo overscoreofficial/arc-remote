@@ -1,6 +1,6 @@
 # Privacy Policy for Arc Remote for LG TV
 
-Last updated: 10 December 2026
+Last updated: 13 December 2026
 
 Arc Remote ("the app") is a remote control app for LG TVs. This policy explains what information the app handles. In short: the app has no accounts and no ads. It collects anonymous usage data and error reports that cannot be linked to you, and the data about your TV stays on your device.
 
@@ -41,7 +41,7 @@ To understand how the app is used and what breaks, the app sends the following t
 - **Usage data:** events such as connection attempts and how long they take, the TV brand, which TV apps you launch, favourites and shortcuts you add or remove, and how often you open the upgrade screen.
 - **Error reports:** the type of error and where in the code it happened. They contain no message text and no personal information.
 - **Technical details:** the app version, Android version, device type, screen size and language.
-- **Diagnostics:** your TV's model and software version, and details about your network connection, such as connection type, Wi-Fi band and signal strength range, whether a VPN or battery saver is on, basic local network settings, and technical error codes when finding or pairing with a TV fails. These do not include your network's name, your IP address or your location.
+- **Diagnostics:** your TV's model and software version, and details about your network connection, such as connection type, Wi-Fi band and signal strength range, whether a VPN or battery saver is on, basic local network settings, and technical error codes when finding or pairing with a TV fails. They also include the software and service descriptions announced by devices that reply when the app searches, which helps us improve how it finds TVs. These do not include your network's name, your IP address or your location.
 - **Identifier:** each launch uses a new random ID. If you choose "Recognise this device between launches", the app keeps one random ID on your device so that launches can be linked together. It is not tied to you, and turning the option off deletes it. You can change this at any time under "Your data" in the app.
 - **IP address and location:** not stored.
 
