@@ -1,8 +1,8 @@
 # Privacy Policy for Arc Remote for LG TV
 
-Last updated: 13 December 2026
+Last updated: 31 December 2026
 
-Arc Remote ("the app") is a remote control app for LG TVs. This policy explains what information the app handles. In short: the app has no accounts and no ads. It collects anonymous usage data and error reports that cannot be linked to you, and the data about your TV stays on your device.
+Arc Remote ("the app") is a remote control app for LG TVs. This policy explains what information the app handles. In short: the app has no accounts and no ads. It collects anonymous usage data and error reports, and the data about your TV stays on your device.
 
 ## 1. Information the app stores on your device
 
@@ -26,9 +26,8 @@ The app requests the Android "Internet" permission because local network communi
 The app does not collect or transmit:
 
 - Names, email addresses, or any other personal information
-- Location data
+- Precise location data
 - Contacts, photos, files, microphone or camera data
-- Advertising identifiers
 - Your TV's name, IP address or MAC address
 - Pairing keys, or anything you type on the remote
 
@@ -47,22 +46,26 @@ To understand how the app is used and what breaks, the app sends the following t
 
 This data is handled by PostHog (usage data) and Sentry (error reports), both in the EU region.
 
-## 5. Sharing of information
+## 5. Advertising
 
-We do not sell your data. The only parties that handle the anonymous usage data and error reports are PostHog and Sentry, which process it on our behalf.
+The app shows no ads, but we do advertise it. If you turn on "Recognise this device between launches", the app also sends usage data, including your device's advertising ID, to Google (Google Analytics for Firebase), so we can measure whether our ads work. It is not used to personalise ads. Turning the option off stops this.
 
-## 6. Children
+## 6. Sharing of information
+
+We do not sell your data. PostHog and Sentry process usage data and error reports on our behalf. Google receives the data described in section 5.
+
+## 7. Children
 
 The app does not knowingly collect personal information from anyone, including children under 13.
 
-## 7. Your control
+## 8. Your control
 
 You can choose whether the app keeps a random ID on your device under "Your data" in the app. You can remove a paired TV from within the app, or remove all stored data at any time by clearing the app's storage in Android settings or uninstalling the app.
 
-## 8. Changes to this policy
+## 9. Changes to this policy
 
 If this policy changes, the updated version will be published at this same address with a new "Last updated" date.
 
-## 9. Contact
+## 10. Contact
 
 Questions about this policy can be sent to: joe.overscore@gmail.com
